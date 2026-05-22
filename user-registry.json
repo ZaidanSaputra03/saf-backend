@@ -1,0 +1,62 @@
+{
+  "Operator_Production_1": {
+    "role": "Production",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Operator_Production_2": {
+    "role": "Production",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Operator_Production_3": {
+    "role": "Production",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Operator_Production_4": {
+    "role": "Production",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Operator_Loading_1": {
+    "role": "Loading",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Operator_Shipping_1": {
+    "role": "Shipping",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Operator_Shipping_2": {
+    "role": "Shipping",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Operator_Terminal_1": {
+    "role": "Terminal",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Operator_Fueling_1": {
+    "role": "Aviation Fuel Business",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  },
+  "Auditor_ISCC_1": {
+    "role": "Auditor ISCC",
+    "org": "Auditor ISCC",
+    "mspId": "Org1MSP"
+  },
+  "Auditor_ISCC_2": {
+    "role": "Auditor ISCC",
+    "org": "Auditor ISCC",
+    "mspId": "Org2MSP"
+  },
+  "Aviation_Fuel_Business_2": {
+    "role": "Aviation Fuel Business",
+    "org": "Pertamina Patra Niaga",
+    "mspId": "Org1MSP"
+  }
+}
